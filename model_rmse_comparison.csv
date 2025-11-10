@@ -1,0 +1,6 @@
+Model,RMSE
+Stacking Regressor (KNN+Bag+GB -> Ridge),92.700211
+Gradient Boosting Regressor,93.06272006791433
+Bagging Regressor (100 trees),100.33659342110776
+Decision Tree (max_depth=6),109.62961835891329
+Linear Regression,164.40874135376282
